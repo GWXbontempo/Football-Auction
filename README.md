@@ -2,6 +2,8 @@
 
 Leilão de jogadores de futebol contra bots. Roda direto no navegador: **abra `index.html`** (não precisa de servidor nem de internet).
 
+https://gwxbontempo.github.io/Football-Auction/
+
 ## Estrutura
 
 ```
