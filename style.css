@@ -297,3 +297,11 @@ html{-webkit-text-size-adjust:100%;overscroll-behavior-y:contain}
 button,.btn,.slot,.opt{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 @supports(height:100dvh){body{min-height:100dvh}}
 @media(pointer:coarse){.actions .btn,.opt,.ib{min-height:44px}input,select,.in{font-size:16px}.slot{min-height:64px}}
+
+/* ---------- language selector ---------- */
+.language-row{display:flex;justify-content:flex-end;max-width:980px;margin:12px auto 0;padding:0 18px}
+.langpick{display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid var(--ln);border-radius:10px;background:var(--card);color:var(--tx);font-size:13px}
+.langpick select{max-width:150px;border:0;outline:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.langpick option{background:#101a28;color:#fff}
+.topbar .langpick{margin-left:6px}
+@media(max-width:520px){.topbar .langpick{padding:4px 6px}.topbar .langpick select{max-width:104px;font-size:12px}}
