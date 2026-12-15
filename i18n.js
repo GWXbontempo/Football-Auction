@@ -83,7 +83,7 @@ const I18N={
 'Começar leilão':['Start auction','Comenzar subasta','Lancer les enchères','Auktion starten','Avvia asta'],
 'Você':['You','Tú','Vous','Du','Tu'],
 'Você venceu!':['You won!','¡Has ganado!','Vous avez gagné !','Du hast gewonnen!','Hai vinto!'],
-'Você ficou em ':'You finished in ','Has quedado en el ','Vous avez terminé à la ','Du belegst Platz ','Sei arrivato al ' ,
+'Você ficou em ':['You finished in ','Has quedado en el ','Vous avez terminé à la ','Du belegst Platz ','Sei arrivato al '],
 'Jogar de novo':['Play again','Jugar de nuevo','Rejouer','Erneut spielen','Gioca di nuovo'],
 'Semente':['Seed','Semilla','Graine','Seed','Seme'],
 'Nova partida':['New game','Nueva partida','Nouvelle partie','Neues Spiel','Nuova partita'],
