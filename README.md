@@ -11,16 +11,16 @@ index.html        casca da página (a ordem dos <script> importa)
 i18n.js           idiomas, traduções, preferência persistente e formatação local
 style.css         visual responsivo
 database.js       DADOS: jogadores, goleiros e bandeiras  ← é o arquivo que você edita para mudar o elenco
-  util.js         utilidades e aleatoriedade com semente (makeRng / makeStreams)
-  rules.js        REGRAS: esquema único (RULES_SCHEMA), validação (normalizeRules) e listas de opções
-  catalog.js      posições, formações, encaixe de posição (fit), preço de referência e montagem do catálogo (CAT)
-  storage.js      preferências, histórico e save por IDs (packGame / unpackGame), com migração de saves antigos
-  scoring.js      como um elenco é avaliado (modo "média")
-  engine.js       motor do leilão: estado (G), lances, saldo e reserva, fila, rodada final, passo de tempo
-  ai.js           bots: perfis de dificuldade (DP), personalidades e decisões
-  ui.js           menu, como jogar, histórico, configurações, nova partida, efeitos
-  arena.js        tela do leilão e resultado final
-  main.js         teclado, loop de passo fixo e inicialização
+util.js         utilidades e aleatoriedade com semente (makeRng / makeStreams)
+rules.js        REGRAS: esquema único (RULES_SCHEMA), validação (normalizeRules) e listas de opções
+catalog.js      posições, formações, encaixe de posição (fit), preço de referência e montagem do catálogo (CAT)
+storage.js      preferências, histórico e save por IDs (packGame / unpackGame), com migração de saves antigos
+scoring.js      como um elenco é avaliado (modo "média")
+engine.js       motor do leilão: estado (G), lances, saldo e reserva, fila, rodada final, passo de tempo
+ai.js           bots: perfis de dificuldade (DP), personalidades e decisões
+ui.js           menu, como jogar, histórico, configurações, nova partida, efeitos
+arena.js        tela do leilão e resultado final
+main.js         teclado, loop de passo fixo e inicialização
 tests/            suíte de testes (node tests/run.js)
 ```
 
