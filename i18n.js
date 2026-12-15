@@ -186,6 +186,45 @@ const I18N={
 'Jogar':['Play','Jugar','Jouer','Spielen','Gioca'],
 'Você lidera este leilão. Aguarde os rivais.':['You are leading this auction. Wait for the opponents.','Lideras esta subasta. Espera a los rivales.','Vous êtes en tête de cette enchère. Attendez les adversaires.','Du führst diese Auktion an. Warte auf die Gegner.','Sei in testa a quest’asta. Attendi gli avversari.']
 };
+
+/* Additional auction, results, and feedback vocabulary. */
+Object.assign(I18N,{
+'Aguardando o primeiro lance…':['Waiting for the first bid…','Esperando la primera oferta…','En attente de la première enchère…','Warte auf das erste Gebot…','In attesa della prima offerta…'],
+'anos':['years','años','ans','Jahre','anni'],
+'Jogador':['Player','Jugador','Joueur','Spieler','Giocatore'],
+'Rodada final':['Final round','Ronda final','Tour final','Letzte Runde','Turno finale'],
+'Jogadores':['Players','Jugadores','Joueurs','Spieler','Giocatori'],
+'contratados':['signed','contratados','recrutés','verpflichtet','acquistati'],
+'Você (você)':['You','Tú','Vous','Du','Tu'],
+'Seu elenco':['Your squad','Tu plantilla','Votre équipe','Dein Kader','La tua rosa'],
+'Toque num jogador e depois noutra posição para movê-lo ou trocar. Fora da posição principal o jogador perde parte da nota (secundária: 95%; funções híbridas: ver regras). A bolinha já mostra a nota efetiva.':['Tap a player and then another position to move or swap them. Outside their primary position, a player loses part of their rating (secondary: 95%; hybrid roles: see rules). The circle already shows the effective rating.','Toca a un jugador y luego otra posición para moverlo o intercambiarlo. Fuera de su posición principal, pierde parte de su valoración (secundaria: 95 %; roles híbridos: consulta las reglas). El círculo ya muestra la valoración efectiva.','Touchez un joueur puis un autre poste pour le déplacer ou l’échanger. Hors de son poste principal, sa note est réduite (secondaire : 95 % ; rôles hybrides : voir les règles). Le cercle affiche déjà la note effective.','Tippe auf einen Spieler und dann auf eine andere Position, um ihn zu verschieben oder zu tauschen. Außerhalb seiner Hauptposition sinkt seine Bewertung (Nebenposition: 95 %; Hybridrollen: siehe Regeln). Der Kreis zeigt bereits die effektive Bewertung.','Tocca un giocatore e poi un’altra posizione per spostarlo o scambiarlo. Fuori dal ruolo principale, la valutazione diminuisce (secondario: 95%; ruoli ibridi: vedi regole). Il cerchio mostra già la valutazione effettiva.'],
+'Setor mais forte:':['Strongest area:','Sector más fuerte:','Secteur le plus fort :','Stärkster Bereich:','Settore più forte:'],
+'Defesa':['Defence','Defensa','Défense','Abwehr','Difesa'],
+'Meio-campo':['Midfield','Mediocampo','Milieu','Mittelfeld','Centrocampo'],
+'Ataque':['Attack','Ataque','Attaque','Angriff','Attacco'],
+'Goleiro':['Goalkeeper','Portero','Gardien','Torwart','Portiere'],
+'Você lidera este leilão. Aguarde os rivais.':['You are leading this auction. Wait for the opponents.','Lideras esta subasta. Espera a los rivales.','Vous êtes en tête de cette enchère. Attendez les adversaires.','Du führst diese Auktion an. Warte auf die Gegner.','Sei in testa a quest’asta. Attendi gli avversari.'],
+'Fácil':['Easy','Fácil','Facile','Einfach','Facile'],
+'Médio':['Medium','Medio','Moyen','Mittel','Medio'],
+'Difícil':['Hard','Difícil','Difficile','Schwer','Difficile'],
+'Leilão encerrado':['Auction ended','Subasta finalizada','Enchères terminées','Auktion beendet','Asta conclusa'],
+'Preço inicial':['Starting price','Precio inicial','Prix de départ','Startpreis','Prezzo iniziale'],
+'Maior lance':['Highest bid','Oferta más alta','Enchère la plus élevée','Höchstes Gebot','Offerta più alta'],
+'Próximo mínimo':['Next minimum','Próximo mínimo','Minimum suivant','Nächstes Minimum','Prossimo minimo'],
+'Pausado':['Paused','En pausa','En pause','Pausiert','In pausa'],
+'Resultado final ·':['Final result ·','Resultado final ·','Résultat final ·','Endergebnis ·','Risultato finale ·'],
+'Jogar de novo':['Play again','Jugar de nuevo','Rejouer','Erneut spielen','Gioca di nuovo'],
+'Nova partida':['New game','Nueva partida','Nouvelle partie','Neues Spiel','Nuova partita'],
+'Gasto':['Spent','Gastado','Dépensé','Ausgegeben','Speso'],
+'saldo':['balance','saldo','solde','Guthaben','saldo'],
+'jogadores':['players','jugadores','joueurs','Spieler','giocatori'],
+'Melhor compra:':['Best signing:','Mejor fichaje:','Meilleur recrutement :','Bester Kauf:','Miglior acquisto:'],
+'Mais caro p/ o valor:':['Most overpriced:','Más caro para su valor:','Le plus surpayé :','Teuerster Fehlkauf:','Più pagato rispetto al valore:'],
+'Boa utilização do orçamento.':['Good use of the budget.','Buen uso del presupuesto.','Bonne utilisation du budget.','Gute Budgetnutzung.','Buon utilizzo del budget.'],
+'Setor mais forte:':['Strongest area:','Sector más fuerte:','Secteur le plus fort :','Stärkster Bereich:','Settore più forte:'],
+'mais fraco:':['weakest:','más débil:','le plus faible :','schwächster:','più debole:']
+});
+
 function tr(s){
   s=String(s);
   if(LANG==='pt-BR')return s;
