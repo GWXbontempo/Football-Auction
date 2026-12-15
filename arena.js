@@ -6,7 +6,7 @@
 /* ----- Arena ----- */
 function vArena(){return`
 <div class="topbar">
-  <div class="brand">${BALL}<span>Football Auction</span></div>
+  <div class="brand">${BALL}<span>Football Auction</span></div>${languagePicker()}
   <span class="chip" id="prog"></span><span class="chip ok" id="bal"></span><span class="grow"></span>
   <button class="ib" id="bsnd" onclick="togSound()" aria-label="Som" title="Som (M)"></button>
   <button class="ib" onclick="setPause(true)" aria-label="Pausar" title="Pausar (Espaço)">⏸</button>
