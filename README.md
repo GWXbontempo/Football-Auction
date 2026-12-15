@@ -8,9 +8,9 @@ https://gwxbontempo.github.io/Football-Auction/
 
 ```
 index.html        casca da página (a ordem dos <script> importa)
-css/style.css     visual
+i18n.js           idiomas, traduções, preferência persistente e formatação local
+style.css         visual responsivo
 database.js       DADOS: jogadores, goleiros e bandeiras  ← é o arquivo que você edita para mudar o elenco
-js/
   util.js         utilidades e aleatoriedade com semente (makeRng / makeStreams)
   rules.js        REGRAS: esquema único (RULES_SCHEMA), validação (normalizeRules) e listas de opções
   catalog.js      posições, formações, encaixe de posição (fit), preço de referência e montagem do catálogo (CAT)
@@ -64,3 +64,12 @@ node tests/run.js
 Sem instalar nada (Node 16+). Cobrem: catálogo, regras, reprodutibilidade por semente, salvar/retomar com resultado idêntico,
 migração de save antigo, saves corrompidos, todas as formações × 1/3/5 bots, rodada final, reserva de saldo, Sniper e as telas.
 Antes de mexer no motor, rode; depois de mexer, rode de novo.
+
+
+## Idiomas / Internationalization
+
+O jogo oferece Português (Brasil), English, Español, Français, Deutsch e Italiano.
+O idioma pode ser alterado no menu, nas configurações, durante o leilão e na tela de resultado.
+A escolha fica salva localmente no navegador e não altera saves, regras, semente, fila de jogadores ou decisões da IA.
+O português é o idioma de fallback. A formatação numérica acompanha o idioma selecionado; os valores continuam expressos em M$.
+As traduções ficam centralizadas em `i18n.js` para facilitar revisão e expansão.
