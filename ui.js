@@ -55,13 +55,13 @@ const swatches=()=>`<div class="sws">${COLORS.map(([c,n])=>`<button class="sw${P
 
 function render(top){
   const A=$('#app');document.body.dataset.scr=scr;if(top)window.scrollTo(0,0);
-  A.innerHTML=({menu:vMenu,how:vHow,hist:vHist,setup:vSetup,settings:vSettings,arena:vArena,final:vFinal})[scr]();
+  A.innerHTML=translatedHTML(({menu:vMenu,how:vHow,hist:vHist,setup:vSetup,settings:vSettings,arena:vArena,final:vFinal})[scr]());
   if(scr==='arena')mountArena()}
 
 function vMenu(){
   const sv=readSave(),m=sv&&saveMeta(sv);let sum='';
   if(m)sum=m.done?`Concluída · ${m.form}`:`Jogador ${Math.min(m.idx+1,m.total)}/${m.total} · ${m.squad}/${m.slots} contratados · ${fmt(m.rem)}`;
-  return`<div class="hero">
+  return`<div class="language-row">${languagePicker()}</div><div class="hero">
   <div class="logo">${BALL}</div>
   <h1>Football<br><span>Auction</span></h1>
   <p class="tagline">Dispute craques em leilões contra a IA e monte o melhor elenco. Economia 100% fictícia.</p>
@@ -115,6 +115,7 @@ function clearHist(){ask('Limpar o histórico?','Todas as partidas concluídas s
 function vSettings(){
   return`<div class="top2"><button class="ib" onclick="go('menu')" aria-label="Voltar">←</button><h2>Configurações</h2></div>
   <div class="card">
+    <div class="field"><div class="lab">Idioma / Language</div>${languagePicker()}</div>
     <div class="field"><div class="lab">Cor do tema <small>muda o visual todo</small></div>${swatches()}</div>
     <div class="field"><div class="lab">Ritmo dos adversários <small>tempo que os bots levam para reagir a um lance</small></div>${seg('pace',Object.entries(PACES).map(([k,v])=>[k,v[0]]))}</div>
     <div class="field"><div class="lab">Som</div>${seg('sound',[[true,'🔊 Ligado'],[false,'🔇 Desligado']],'p')}</div>
