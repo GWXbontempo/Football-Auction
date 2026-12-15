@@ -219,3 +219,24 @@ function setLang(lang){
   if(typeof render==='function')render();
 }
 document.documentElement.lang=LANG;
+
+/* Translate content inserted later by the auction renderer, toasts and dialogs. */
+if(typeof MutationObserver!=='undefined'){
+  const i18nObserver=new MutationObserver(records=>{
+    for(const rec of records){
+      if(rec.type==='characterData'){
+        const n=rec.target;
+        if(n.nodeValue&&n.nodeValue.trim()){const v=tr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+      }
+      for(const n of rec.addedNodes||[]){
+        if(n.nodeType===Node.TEXT_NODE){if(n.nodeValue&&n.nodeValue.trim()){const v=tr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}}
+        else if(n.nodeType===Node.ELEMENT_NODE)translateTree(n);
+      }
+      if(rec.type==='attributes'&&rec.target.nodeType===Node.ELEMENT_NODE){
+        const el=rec.target;
+        for(const a of ['placeholder','title','aria-label'])if(el.hasAttribute(a)){const v=tr(el.getAttribute(a));if(v!==el.getAttribute(a))el.setAttribute(a,v)}
+      }
+    }
+  });
+  i18nObserver.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['placeholder','title','aria-label']});
+}
