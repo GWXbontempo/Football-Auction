@@ -6,7 +6,7 @@
 /* ----- Arena ----- */
 function vArena(){return`
 <div class="topbar">
-  <div class="brand">${BALL}<span>Football Auction</span></div>${languagePicker()}
+  <div class="brand">${BALL}<span>Football Auction</span></div>${languagePicker()}${languagePicker()}
   <span class="chip" id="prog"></span><span class="chip ok" id="bal"></span><span class="grow"></span>
   <button class="ib" id="bsnd" onclick="togSound()" aria-label="Som" title="Som (M)"></button>
   <button class="ib" onclick="setPause(true)" aria-label="Pausar" title="Pausar (Espaço)">⏸</button>
@@ -190,7 +190,7 @@ function clock(){
 function vFinal(){
   const r=G.parts.map(pt=>({pt,...score(pt)})).sort((a,b)=>b.sc-a.sc),me=r.findIndex(x=>x.pt.id==='u')+1;
   const medal=['🥇','🥈','🥉'],ord=r.length>=3?[1,0,2]:r.length===2?[1,0]:[0];
-  return`<div class="topbar"><div class="brand">${BALL}<span>Football Auction</span></div><span class="grow"></span><button class="btn sm" onclick="go('menu')">Menu</button></div>
+  return`<div class="topbar"><div class="brand">${BALL}<span>Football Auction</span></div>${languagePicker()}<span class="grow"></span><button class="btn sm" onclick="go('menu')">Menu</button></div>
   <div class="headline"><div class="caps">Resultado final · ${G.rules.form}</div><h2>${me===1?'🏆 Você venceu!':'Você ficou em '+me+'º lugar'}</h2><div class="mu xs" style="margin-top:6px">Semente <b>${G.seed}</b> · digite-a em Nova partida → Avançado para repetir esta fila e estes adversários</div></div>
   <div class="podium">${ord.map(i=>{const x=r[i];return`<div class="pod p${i+1}${x.pt.id==='u'?' me':''}" style="--pc:${x.pt.col}"><div class="medal">${medal[i]}</div><div class="crest">${x.pt.crest}</div><b>${esc(x.pt.name)}</b><div class="sc">${x.sc.toFixed(1)}</div></div>`}).join('')}</div>
   <div class="row" style="margin-bottom:16px"><button class="btn pri" style="flex:1" onclick="replay()">🔁 Jogar de novo</button><button class="btn" style="flex:1" onclick="go('setup')">Nova partida</button></div>
