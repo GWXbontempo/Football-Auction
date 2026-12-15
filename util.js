@@ -9,7 +9,7 @@
 const $=s=>document.querySelector(s);
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt=v=>'M$ '+(+v).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2});
+const fmt=v=>'M$ '+(+v).toLocaleString(typeof LANG_LOCALE!=='undefined'?LANG_LOCALE[LANG]:'pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2});
 const lsGet=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
 
